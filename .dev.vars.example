@@ -1,0 +1,2 @@
+# Copia este archivo como .dev.vars para probar en local (no se sube a git).
+APP_TOKEN=una-clave-larga-que-te-inventes

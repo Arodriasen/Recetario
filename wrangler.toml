@@ -1,0 +1,9 @@
+name = "recetario"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+# IA gratuita de Cloudflare (10.000 neuronas al día, sin tarjeta).
+[ai]
+binding = "AI"
+remote = true # la IA siempre se ejecuta en Cloudflare, también en local
