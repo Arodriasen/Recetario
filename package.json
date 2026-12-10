@@ -9,7 +9,7 @@
     "build": "tsc -b && tsc -p functions && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "deploy": "npm run build && wrangler pages deploy dist --project-name recetario",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name recetario --branch main",
     "icons": "pwa-assets-generator"
   },
   "dependencies": {
